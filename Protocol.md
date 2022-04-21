@@ -1,3 +1,5 @@
+⚠️ **このページは近く変更される予定です．**
+
 ⚠️ **このページはv3についてのページです．v2のプロトコルについては[ここ](https://github.com/digitalcurling/DigitalCurling/blob/df9981c71730a249cf34252d102f7d0a54fd92e5/DCP.md)を参照ください．**
 
 ---
